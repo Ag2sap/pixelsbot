@@ -28,7 +28,7 @@ If capture reports missing X11 libraries, stop and inspect the missing dependenc
 From the repository root, in an X11 terminal:
 
 ```bash
-PYTHONPATH=app python -m pixelsbot.cli observe --config config/observer.toml
+PYTHONPATH=app python -m pixelsbot.cli --config config/observer.toml observe
 ```
 
 In a second terminal, start the dashboard:
